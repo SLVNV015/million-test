@@ -3,5 +3,6 @@ dist
 build
 .env
 .DS_Store
+.deploy
 client/dist
 server/dist
